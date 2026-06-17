@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Casa EmRic — Greek Beef Pita Bowls</title>
+<title>Casa EmRic — Our Favourite Recipes</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Caveat:wght@500;600&family=Albert+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -23,24 +23,21 @@
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
-
   html { scroll-behavior: smooth; }
 
   body {
     background-color: var(--cream);
-    background-image:
-      radial-gradient(circle at 1px 1px, rgba(58,37,23,0.05) 1px, transparent 0);
+    background-image: radial-gradient(circle at 1px 1px, rgba(58,37,23,0.05) 1px, transparent 0);
     background-size: 22px 22px;
     color: var(--espresso);
     font-family: 'Albert Sans', sans-serif;
-    font-weight: 400;
-    line-height: 1.7;
+    font-weight: 400; line-height: 1.7;
     -webkit-font-smoothing: antialiased;
   }
 
-  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 
-  /* ---- Tile ribbon (signature element) ---- */
+  /* ---- Tile ribbon ---- */
   .tile-ribbon {
     height: 16px;
     background-image:
@@ -55,237 +52,106 @@
   }
 
   /* ---- Hero ---- */
-  .hero {
-    text-align: center;
-    padding: 56px 24px 44px;
-    position: relative;
-  }
+  .hero { text-align: center; padding: 60px 24px 30px; position: relative; }
+  .corner-olive { position: absolute; top: 8px; pointer-events: none; opacity: 0.5; }
+  .corner-olive.left { left: 0; }
+  .corner-olive.right { right: 0; transform: scaleX(-1); }
   .eyebrow {
-    font-family: 'Caveat', cursive;
-    font-size: 30px;
-    color: var(--tomato-soft);
-    font-weight: 600;
-    line-height: 1;
+    font-family: 'Caveat', cursive; font-size: 32px;
+    color: var(--tomato-soft); font-weight: 600; line-height: 1;
   }
   .house {
-    font-family: 'Fraunces', serif;
-    font-weight: 600;
-    font-size: 15px;
-    letter-spacing: 0.42em;
-    text-transform: uppercase;
-    color: var(--olive);
-    margin: 14px 0 6px;
-    padding-left: 0.42em;
+    font-family: 'Fraunces', serif; font-weight: 600; font-size: 15px;
+    letter-spacing: 0.42em; text-transform: uppercase; color: var(--olive);
+    margin: 14px 0 6px; padding-left: 0.42em;
   }
   .house-rule {
     display: flex; align-items: center; justify-content: center;
-    gap: 16px; margin: 4px 0 26px;
-    color: var(--saffron);
+    gap: 16px; margin: 4px 0 22px; color: var(--saffron);
   }
   .house-rule::before, .house-rule::after {
     content: ""; height: 1px; width: 60px; background: var(--terracotta); opacity: 0.5;
   }
   .house-rule span { font-size: 14px; color: var(--espresso-soft); letter-spacing: 0.1em; }
   h1 {
-    font-family: 'Fraunces', serif;
-    font-weight: 600;
-    font-size: clamp(40px, 8vw, 76px);
-    line-height: 1.02;
-    color: var(--tomato);
-    letter-spacing: -0.01em;
+    font-family: 'Fraunces', serif; font-weight: 600;
+    font-size: clamp(40px, 8vw, 76px); line-height: 1.02;
+    color: var(--tomato); letter-spacing: -0.01em;
   }
   h1 .light { font-style: italic; font-weight: 400; color: var(--terracotta); }
   .tagline {
-    max-width: 540px; margin: 22px auto 0;
-    font-size: 18px; color: var(--espresso-soft);
-    font-family: 'Fraunces', serif; font-style: italic; font-weight: 400;
+    max-width: 540px; margin: 22px auto 0; font-size: 18px;
+    color: var(--espresso-soft); font-family: 'Fraunces', serif;
+    font-style: italic; font-weight: 400;
   }
-
-  /* ---- Meta strip ---- */
-  .meta {
-    display: flex; flex-wrap: wrap; justify-content: center; gap: 0;
-    margin: 38px auto 0; max-width: 620px;
-    border: 1.5px solid rgba(166,41,31,0.25);
-    border-radius: 4px;
-    background: rgba(250,241,221,0.6);
-    overflow: hidden;
-  }
-  .meta-item {
-    flex: 1 1 0; min-width: 130px; text-align: center;
-    padding: 18px 12px;
-    border-right: 1px solid rgba(166,41,31,0.18);
-  }
-  .meta-item:last-child { border-right: none; }
-  .meta-label {
-    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--olive); font-weight: 600;
-  }
-  .meta-val {
-    font-family: 'Fraunces', serif; font-size: 26px; font-weight: 500;
-    color: var(--espresso); margin-top: 2px;
-  }
-  .meta-val small { font-size: 14px; color: var(--espresso-soft); font-family: 'Albert Sans'; }
-
-  /* ---- Section frame ---- */
-  section { padding: 48px 0; }
-  .section-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 28px; }
-  .section-num {
-    font-family: 'Caveat', cursive; font-size: 34px; color: var(--saffron);
-    font-weight: 600; line-height: 1;
-  }
-  h2 {
-    font-family: 'Fraunces', serif; font-weight: 600;
-    font-size: clamp(28px, 5vw, 40px); color: var(--tomato);
-    line-height: 1;
-  }
-
-  /* ---- Serving scaler ---- */
-  .scaler {
-    display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
-    background: var(--espresso); color: var(--cream);
-    border-radius: 6px; padding: 20px 26px; margin-bottom: 32px;
-  }
-  .scaler-label { font-family: 'Fraunces', serif; font-size: 19px; font-weight: 500; flex: 1; min-width: 160px; }
-  .scaler-label .sub { display: block; font-family: 'Albert Sans'; font-size: 13px; font-weight: 300; opacity: 0.7; letter-spacing: 0.02em; }
-  .stepper { display: flex; align-items: center; gap: 4px; }
-  .stepper button {
-    width: 44px; height: 44px; border-radius: 50%;
-    border: 1.5px solid var(--saffron); background: transparent;
-    color: var(--saffron); font-size: 24px; font-family: 'Fraunces', serif;
-    cursor: pointer; display: flex; align-items: center; justify-content: center;
-    transition: background 0.15s, color 0.15s; line-height: 0;
-  }
-  .stepper button:hover { background: var(--saffron); color: var(--espresso); }
-  .stepper button:active { transform: scale(0.94); }
-  .stepper button:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 2px; }
-  .servings-count {
-    font-family: 'Fraunces', serif; font-size: 38px; font-weight: 600;
-    min-width: 54px; text-align: center; color: var(--saffron);
-  }
-
-  /* ---- Ingredients ---- */
-  .ing-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: start; }
-  .ing-block h3 {
-    font-family: 'Fraunces', serif; font-size: 17px; font-weight: 600;
-    color: var(--olive); text-transform: uppercase; letter-spacing: 0.14em;
-    margin-bottom: 14px; padding-bottom: 8px;
-    border-bottom: 2px dotted rgba(94,106,51,0.4);
-  }
-  .ing-block + .ing-block { margin-top: 28px; }
-  ul.ings { list-style: none; }
-  ul.ings li {
-    display: flex; align-items: flex-start; gap: 12px;
-    padding: 9px 0; cursor: pointer;
-    border-bottom: 1px solid rgba(58,37,23,0.08);
-  }
-  ul.ings li:last-child { border-bottom: none; }
-  .check {
-    flex-shrink: 0; width: 22px; height: 22px; margin-top: 2px;
-    border: 1.5px solid var(--terracotta); border-radius: 5px;
-    display: flex; align-items: center; justify-content: center;
-    transition: background 0.15s; background: transparent;
-  }
-  .check svg { width: 14px; height: 14px; stroke: var(--cream); stroke-width: 3; fill: none; opacity: 0; transition: opacity 0.15s; }
-  li.done .check { background: var(--olive-soft); border-color: var(--olive-soft); }
-  li.done .check svg { opacity: 1; }
-  li.done .ing-text { color: var(--espresso-soft); text-decoration: line-through; text-decoration-color: rgba(107,82,63,0.4); }
-  .ing-amt { font-family: 'Fraunces', serif; font-weight: 600; color: var(--tomato); white-space: nowrap; }
-  .ing-text { flex: 1; }
-
-  /* ---- Story card ---- */
-  .story {
-    background: var(--cream-deep);
-    border-radius: 6px; padding: 26px 28px;
-    border-left: 5px solid var(--saffron);
-  }
-  .story .from { font-family: 'Caveat', cursive; font-size: 26px; color: var(--terracotta); font-weight: 600; }
-  .story p { font-size: 15.5px; color: var(--espresso-soft); margin-top: 8px; }
-  .tips { margin-top: 20px; }
-  .tips .tip { display: flex; gap: 10px; padding: 7px 0; font-size: 14.5px; }
-  .tips .tip strong { color: var(--olive); font-weight: 600; }
-  .tips .tip .dot { color: var(--saffron); font-weight: 700; }
-
-  /* ---- Steps ---- */
-  .steps { counter-reset: step; }
-  .step {
-    display: grid; grid-template-columns: 64px 1fr; gap: 22px;
-    padding: 24px 0;
-    border-bottom: 1px solid rgba(58,37,23,0.1);
-  }
-  .step:last-child { border-bottom: none; }
-  .step-num {
-    counter-increment: step;
-    font-family: 'Fraunces', serif; font-size: 30px; font-weight: 600;
-    color: var(--cream); background: var(--tomato);
-    width: 56px; height: 56px; border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-  }
-  .step-num::before { content: counter(step); }
-  .step-body h4 {
-    font-family: 'Fraunces', serif; font-size: 21px; font-weight: 600;
-    color: var(--terracotta); margin-bottom: 5px;
-  }
-  .step-body p { font-size: 16px; color: var(--espresso); }
-  .timer {
-    display: inline-flex; align-items: center; gap: 6px; margin-top: 10px;
-    font-size: 13px; font-weight: 500; color: var(--olive);
-    background: rgba(94,106,51,0.12); border-radius: 20px; padding: 4px 12px;
-  }
-
-  /* ---- Pairing footer ---- */
-  .closing {
-    text-align: center; padding: 56px 24px 40px;
-    background: var(--espresso); color: var(--cream);
-    margin-top: 40px;
-  }
-  .closing .knife { font-family: 'Caveat', cursive; font-size: 28px; color: var(--saffron); }
-  .closing h3 { font-family: 'Fraunces', serif; font-size: 32px; font-weight: 600; margin: 8px 0 14px; }
-  .closing p { max-width: 440px; margin: 0 auto; font-size: 15px; opacity: 0.85; font-weight: 300; }
-  .closing .sig { font-family: 'Caveat', cursive; font-size: 32px; color: var(--terracotta); margin-top: 22px; }
-
-  /* ---- Illustrations ---- */
-  .illus { display: block; }
-  .hero-illus {
-    display: flex; justify-content: center; align-items: flex-end; gap: 22px;
-    margin: 0 0 6px;
-  }
+  .hero-illus { display: flex; justify-content: center; align-items: flex-end; gap: 22px; margin: 0 0 14px; }
   .hero-illus svg { opacity: 0.92; }
-  .corner-olive {
-    position: absolute; top: 8px; pointer-events: none; opacity: 0.5;
+
+  /* ---- Collection header ---- */
+  .collection { padding: 30px 0 60px; }
+  .collection-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 30px; }
+  .section-num { font-family: 'Caveat', cursive; font-size: 34px; color: var(--saffron); font-weight: 600; line-height: 1; }
+  h2 { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(26px, 5vw, 36px); color: var(--tomato); line-height: 1; }
+  .count { margin-left: auto; font-size: 13px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--olive); font-weight: 600; }
+
+  /* ---- Recipe cards ---- */
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 26px; }
+  .card {
+    display: flex; flex-direction: column;
+    background: var(--cream-deep); border-radius: 8px; overflow: hidden;
+    text-decoration: none; color: inherit;
+    border: 1.5px solid rgba(166,41,31,0.18);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
   }
-  .corner-olive.left { left: 0; }
-  .corner-olive.right { right: 0; transform: scaleX(-1); }
-  .section-head { position: relative; }
-  .head-illus { margin-left: auto; opacity: 0.9; }
-  .story { position: relative; overflow: hidden; }
-  .story-lemon { position: absolute; right: -18px; bottom: -22px; opacity: 0.16; pointer-events: none; }
-  .divider-illus {
-    display: flex; align-items: center; justify-content: center; gap: 18px;
-    margin: 8px 0 0; color: var(--terracotta);
+  .card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(58,37,23,0.14); border-color: rgba(166,41,31,0.4); }
+  .card:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px; }
+  .card-art {
+    height: 150px; display: flex; align-items: center; justify-content: center;
+    background: var(--cream);
+    border-bottom: 2px dotted rgba(94,106,51,0.4);
+    position: relative;
   }
-  .divider-illus::before, .divider-illus::after {
-    content: ""; height: 1.5px; flex: 1; max-width: 120px;
-    background: linear-gradient(90deg, transparent, rgba(201,102,60,0.5), transparent);
+  .card-art::before {
+    content: ""; position: absolute; inset: 0;
+    background-image: radial-gradient(circle at 1px 1px, rgba(58,37,23,0.05) 1px, transparent 0);
+    background-size: 18px 18px; opacity: 0.6;
   }
-  .closing-illus { display: flex; justify-content: center; gap: 20px; margin-bottom: 18px; }
-  .closing-illus svg { opacity: 0.9; }
-  .float-herb { position: absolute; opacity: 0.13; pointer-events: none; }
+  .card-art svg { position: relative; }
+  .card-body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
+  .card-kicker { font-family: 'Caveat', cursive; font-size: 22px; color: var(--terracotta); font-weight: 600; line-height: 1; }
+  .card h3 {
+    font-family: 'Fraunces', serif; font-weight: 600; font-size: 24px;
+    color: var(--tomato); line-height: 1.1; margin: 5px 0 10px;
+  }
+  .card p { font-size: 14.5px; color: var(--espresso-soft); flex: 1; }
+  .card-meta {
+    display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px;
+    padding-top: 16px; border-top: 1px solid rgba(58,37,23,0.1);
+  }
+  .pill {
+    font-size: 12px; font-weight: 500; color: var(--olive);
+    background: rgba(94,106,51,0.12); border-radius: 20px; padding: 3px 11px;
+  }
+  .card-go {
+    margin-top: 16px; font-family: 'Fraunces', serif; font-size: 14px;
+    font-style: italic; color: var(--terracotta);
+    display: inline-flex; align-items: center; gap: 7px;
+  }
+  .card:hover .card-go { gap: 11px; }
+  .card-go svg { stroke: currentColor; transition: transform 0.18s; }
+
+  /* ---- Closing footer ---- */
+  .closing { text-align: center; padding: 50px 24px 40px; background: var(--espresso); color: var(--cream); margin-top: 20px; }
+  .closing .knife { font-family: 'Caveat', cursive; font-size: 28px; color: var(--saffron); }
+  .closing h3 { font-family: 'Fraunces', serif; font-size: 30px; font-weight: 600; margin: 8px 0 14px; }
+  .closing p { max-width: 460px; margin: 0 auto; font-size: 15px; opacity: 0.85; font-weight: 300; }
+  .closing .sig { font-family: 'Caveat', cursive; font-size: 32px; color: var(--terracotta); margin-top: 20px; }
 
   @media (max-width: 720px) {
     .corner-olive { width: 90px; }
     .hero-illus svg { transform: scale(0.85); }
+    .collection-head .count { display: none; }
   }
-
-
-  @media (max-width: 720px) {
-    .ing-grid { grid-template-columns: 1fr; gap: 28px; }
-    .meta-item { flex-basis: 50%; min-width: 0; }
-    .meta-item:nth-child(2) { border-right: none; }
-    section { padding: 36px 0; }
-    .step { grid-template-columns: 48px 1fr; gap: 16px; }
-    .step-num { width: 44px; height: 44px; font-size: 24px; }
-  }
-
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     * { transition: none !important; }
@@ -306,9 +172,7 @@
         <ellipse cx="88" cy="82" rx="9" ry="5" transform="rotate(-12 88 82)"/>
       </g>
       <g fill="#5E6A33">
-        <circle cx="45" cy="30" r="4.5"/>
-        <circle cx="66" cy="49" r="4.5"/>
-        <circle cx="84" cy="71" r="4.5"/>
+        <circle cx="45" cy="30" r="4.5"/><circle cx="66" cy="49" r="4.5"/><circle cx="84" cy="71" r="4.5"/>
       </g>
     </svg>
     <svg class="corner-olive right" width="130" height="130" viewBox="0 0 130 130" fill="none" aria-hidden="true">
@@ -320,307 +184,115 @@
         <ellipse cx="88" cy="82" rx="9" ry="5" transform="rotate(-12 88 82)"/>
       </g>
       <g fill="#5E6A33">
-        <circle cx="45" cy="30" r="4.5"/>
-        <circle cx="66" cy="49" r="4.5"/>
-        <circle cx="84" cy="71" r="4.5"/>
+        <circle cx="45" cy="30" r="4.5"/><circle cx="66" cy="49" r="4.5"/><circle cx="84" cy="71" r="4.5"/>
       </g>
     </svg>
+
     <div class="wrap">
       <div class="hero-illus" aria-hidden="true">
-        <!-- Lemon with leaf -->
-        <svg width="58" height="64" viewBox="0 0 58 64" fill="none">
+        <!-- whisk -->
+        <svg width="44" height="60" viewBox="0 0 44 60" fill="none">
+          <path d="M22 2 L22 24" stroke="#3A2517" stroke-width="3" stroke-linecap="round"/>
+          <path d="M22 24 C 12 30, 10 44, 16 56 M22 24 C 32 30, 34 44, 28 56 M22 24 C 18 32, 18 48, 22 58 M22 24 C 26 32, 26 48, 22 58" stroke="#5E6A33" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </svg>
+        <!-- pot -->
+        <svg width="86" height="58" viewBox="0 0 86 58" fill="none">
+          <path d="M14 22 h58 v22 a8 8 0 0 1 -8 8 h-42 a8 8 0 0 1 -8 -8z" fill="#A6291F" stroke="#3A2517" stroke-width="2.4"/>
+          <rect x="10" y="16" width="66" height="9" rx="3" fill="#C9663C" stroke="#3A2517" stroke-width="2.4"/>
+          <path d="M6 20 q -4 0 -4 4 M80 20 q 4 0 4 4" stroke="#3A2517" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <path d="M34 10 q 2 -6 8 -7 M48 10 q -1 -5 4 -8" stroke="#7C8848" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+          <circle cx="43" cy="9" r="2.5" fill="#E2A235"/>
+        </svg>
+        <!-- lemon -->
+        <svg width="48" height="54" viewBox="0 0 58 64" fill="none">
           <ellipse cx="29" cy="38" rx="20" ry="23" fill="#E2A235" stroke="#3A2517" stroke-width="2.2"/>
           <ellipse cx="22" cy="31" rx="6" ry="8" fill="#F2C45E" opacity="0.7"/>
           <path d="M29 16 q -2 -8 -12 -10 q 4 8 12 10z" fill="#7C8848" stroke="#3A2517" stroke-width="2"/>
-          <path d="M21 8 q 3 4 7 7" stroke="#5E6A33" stroke-width="1.6" fill="none"/>
-          <path d="M29 60 l0 2 M14 56 l-1.5 1.5 M44 56 l1.5 1.5" stroke="#3A2517" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-        <!-- Bowl of beef with pita -->
-        <svg width="92" height="72" viewBox="0 0 92 72" fill="none">
-          <path d="M10 34 a36 36 0 0 0 72 0z" fill="#A6291F" stroke="#3A2517" stroke-width="2.4"/>
-          <ellipse cx="46" cy="34" rx="36" ry="9" fill="#C9663C" stroke="#3A2517" stroke-width="2.4"/>
-          <ellipse cx="46" cy="33" rx="29" ry="6" fill="#FAF1DD"/>
-          <g fill="#8B3A2C"><circle cx="34" cy="33" r="3"/><circle cx="46" cy="35" r="3"/><circle cx="58" cy="32" r="3"/><circle cx="40" cy="36" r="2.5"/><circle cx="53" cy="36" r="2.5"/></g>
-          <g fill="#5E6A33"><circle cx="38" cy="31" r="1.6"/><circle cx="50" cy="31" r="1.6"/></g>
-          <path d="M62 8 a14 14 0 0 1 6 24" fill="#E8C77A" stroke="#3A2517" stroke-width="2.2"/>
-          <path d="M64 13 a9 9 0 0 1 3 15" stroke="#C9663C" stroke-width="1.4" fill="none"/>
-        </svg>
-        <!-- Garlic bulb -->
-        <svg width="50" height="64" viewBox="0 0 50 64" fill="none">
-          <path d="M25 12 C 10 22, 8 44, 16 54 q 9 8 18 0 c 8 -10 6 -32 -9 -42z" fill="#FAF1DD" stroke="#3A2517" stroke-width="2.2"/>
-          <path d="M25 14 C 20 26, 19 46, 22 56" stroke="#C9663C" stroke-width="1.5" fill="none" opacity="0.6"/>
-          <path d="M25 14 C 30 26, 31 46, 28 56" stroke="#C9663C" stroke-width="1.5" fill="none" opacity="0.6"/>
-          <path d="M25 12 q 0 -8 -4 -10 M25 12 q 0 -7 4 -9" stroke="#7C8848" stroke-width="2.2" fill="none" stroke-linecap="round"/>
         </svg>
       </div>
       <div class="eyebrow">fatto con amore ~ made with love</div>
       <div class="house">Casa EmRic</div>
       <div class="house-rule"><span>est. at our table</span></div>
-      <h1>Greek Beef<br /><span class="light">Pita Bowls</span></h1>
-      <p class="tagline">A deconstructed gyro — warm spiced beef, cool tzatziki, and a little char on the pita. The kind of supper everyone leans in for.</p>
-
-      <div class="meta">
-        <div class="meta-item">
-          <div class="meta-label">Serves</div>
-          <div class="meta-val" id="meta-serves">4</div>
-        </div>
-        <div class="meta-item">
-          <div class="meta-label">On the table</div>
-          <div class="meta-val">30 <small>min</small></div>
-        </div>
-        <div class="meta-item">
-          <div class="meta-label">From the region</div>
-          <div class="meta-val" style="font-size:20px">Mediterranean</div>
-        </div>
-        <div class="meta-item">
-          <div class="meta-label">Difficulty</div>
-          <div class="meta-val" style="font-size:20px">Easy</div>
-        </div>
-      </div>
+      <h1>Our Favourite<br /><span class="light">Recipes</span></h1>
+      <p class="tagline">The dishes we keep coming back to — gathered, scaled, and saved for the next time someone asks "what are we making tonight?"</p>
     </div>
   </header>
 
   <main class="wrap">
-
-    <section id="ingredients">
-      <div class="scaler">
-        <div class="scaler-label">How many at the table tonight?
-          <span class="sub">Tap to scale every amount below</span>
-        </div>
-        <div class="stepper">
-          <button id="minus" aria-label="Fewer servings">&minus;</button>
-          <div class="servings-count" id="serv">4</div>
-          <button id="plus" aria-label="More servings">&plus;</button>
-        </div>
+    <section class="collection">
+      <div class="collection-head">
+        <span class="section-num">la cucina</span>
+        <h2>The recipe box</h2>
+        <span class="count">2 recipes</span>
       </div>
 
-      <div class="section-head">
-        <span class="section-num">la spesa</span>
-        <h2>The shopping list</h2>
-        <svg class="head-illus" width="60" height="44" viewBox="0 0 60 44" fill="none" aria-hidden="true">
-          <ellipse cx="14" cy="30" rx="11" ry="13" fill="#A6291F" stroke="#3A2517" stroke-width="2"/>
-          <path d="M14 17 q -2 -7 3 -11" stroke="#5E6A33" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-          <path d="M14 17 q 2 -6 -2 -10" stroke="#7C8848" stroke-width="2" fill="none" stroke-linecap="round"/>
-          <g stroke="#5E6A33" stroke-width="1.8" fill="none" stroke-linecap="round">
-            <path d="M40 40 L 46 14"/>
-            <path d="M43 30 q -6 -2 -7 -8 M43 30 q 6 -1 8 -7 M44 23 q -6 -2 -6 -8 M44 23 q 6 -1 7 -7 M45 17 q -5 -2 -5 -7 M45 17 q 5 -1 6 -6"/>
-          </g>
-        </svg>
-      </div>
+      <div class="card-grid">
 
-      <div class="ing-grid">
-        <div>
-          <div class="ing-block">
-            <h3>For the bowls</h3>
-            <ul class="ings" data-group="bowls"></ul>
+        <a class="card" href="/greek-beef-pita-bowls">
+          <div class="card-art">
+            <svg width="110" height="84" viewBox="0 0 92 72" fill="none" aria-hidden="true">
+              <path d="M10 34 a36 36 0 0 0 72 0z" fill="#A6291F" stroke="#3A2517" stroke-width="2.4"/>
+              <ellipse cx="46" cy="34" rx="36" ry="9" fill="#C9663C" stroke="#3A2517" stroke-width="2.4"/>
+              <ellipse cx="46" cy="33" rx="29" ry="6" fill="#FAF1DD"/>
+              <g fill="#8B3A2C"><circle cx="34" cy="33" r="3"/><circle cx="46" cy="35" r="3"/><circle cx="58" cy="32" r="3"/><circle cx="40" cy="36" r="2.5"/><circle cx="53" cy="36" r="2.5"/></g>
+              <g fill="#5E6A33"><circle cx="38" cy="31" r="1.6"/><circle cx="50" cy="31" r="1.6"/></g>
+              <path d="M62 8 a14 14 0 0 1 6 24" fill="#E8C77A" stroke="#3A2517" stroke-width="2.2"/>
+              <path d="M64 13 a9 9 0 0 1 3 15" stroke="#C9663C" stroke-width="1.4" fill="none"/>
+            </svg>
           </div>
-          <div class="ing-block">
-            <h3>For the tzatziki</h3>
-            <ul class="ings" data-group="tzatziki"></ul>
+          <div class="card-body">
+            <div class="card-kicker">Mediterranean</div>
+            <h3>Greek Beef Pita Bowls</h3>
+            <p>A deconstructed gyro — warm spiced beef, cool tzatziki, and a little char on the pita. The supper everyone leans in for.</p>
+            <div class="card-meta">
+              <span class="pill">30 min</span>
+              <span class="pill">Serves 4</span>
+              <span class="pill">Easy</span>
+            </div>
+            <span class="card-go">See the recipe
+              <svg width="20" height="12" viewBox="0 0 20 12" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6 H17 M12 1 L18 6 L12 11"/></svg>
+            </span>
           </div>
-        </div>
+        </a>
 
-        <aside class="story">
-          <svg class="story-lemon" width="150" height="150" viewBox="0 0 150 150" fill="none" aria-hidden="true">
-            <circle cx="75" cy="75" r="60" fill="#E2A235" stroke="#3A2517" stroke-width="3"/>
-            <circle cx="75" cy="75" r="48" fill="#FAF1DD"/>
-            <g stroke="#E2A235" stroke-width="3" fill="#F2C45E" opacity="0.85">
-              <path d="M75 75 L75 30 a45 45 0 0 1 31 13 z"/>
-              <path d="M75 75 L106 43 a45 45 0 0 1 13 32 z"/>
-              <path d="M75 75 L120 75 a45 45 0 0 1 -13 32 z"/>
-              <path d="M75 75 L107 107 a45 45 0 0 1 -32 13 z"/>
-              <path d="M75 75 L75 120 a45 45 0 0 1 -31 -13 z"/>
-              <path d="M75 75 L43 107 a45 45 0 0 1 -13 -32 z"/>
-              <path d="M75 75 L30 75 a45 45 0 0 1 13 -32 z"/>
-              <path d="M75 75 L43 43 a45 45 0 0 1 32 -13 z"/>
-            </g>
-          </svg>
-          <div class="from">From our kitchen —</div>
-          <p>This is our weeknight hero. Squeeze that cucumber bone-dry for the tzatziki and let it sit while the beef sizzles; it only gets better. Don't skip the char on the pita — that little bit of smoke is the whole soul of the dish.</p>
-          <div class="tips">
-            <div class="tip"><span class="dot">✦</span><span><strong>Make it ahead.</strong> Tzatziki improves after an hour resting in the fridge.</span></div>
-            <div class="tip"><span class="dot">✦</span><span><strong>Add greens.</strong> A handful of romaine or arugula under the beef turns it into a fuller salad bowl.</span></div>
-            <div class="tip"><span class="dot">✦</span><span><strong>Pour something cold.</strong> A crisp Assyrtiko or a dry rosé sings alongside it.</span></div>
+        <a class="card" href="/buffalo-chicken-sweet-potatoes">
+          <div class="card-art">
+            <svg width="120" height="84" viewBox="0 0 96 66" fill="none" aria-hidden="true">
+              <path d="M8 40 C 4 24, 30 14, 48 18 C 66 14, 92 24, 88 40 C 86 54, 60 60, 48 58 C 36 60, 10 54, 8 40z" fill="#C9663C" stroke="#3A2517" stroke-width="2.4"/>
+              <path d="M18 38 C 20 28, 36 24, 48 26 C 60 24, 76 28, 78 38 C 74 30, 60 32, 48 33 C 36 32, 22 30, 18 38z" fill="#FAF1DD"/>
+              <path d="M20 36 q 12 -10 28 -8 q 16 -2 28 8 q -4 10 -14 9 q -6 5 -14 2 q -8 3 -14 -2 q -10 1 -14 -9z" fill="#A6291F" opacity="0.92"/>
+              <g fill="#3A2517" opacity="0.8"><circle cx="36" cy="34" r="2.2"/><circle cx="48" cy="37" r="2.2"/><circle cx="60" cy="33" r="2.2"/></g>
+              <path d="M30 30 q 6 8 0 14 M66 30 q -6 8 0 14" stroke="#E2A235" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+              <g stroke="#5E6A33" stroke-width="2" stroke-linecap="round"><path d="M40 24 l4 -8 M52 24 l3 -7"/></g>
+            </svg>
           </div>
-        </aside>
-      </div>
-    </section>
+          <div class="card-body">
+            <div class="card-kicker">Comfort · high-protein</div>
+            <h3>Buffalo Chicken Stuffed Sweet Potatoes</h3>
+            <p>Creamy buffalo chicken piled into a soft sweet potato and broiled till the cheese bubbles. A 20-minute weeknight win.</p>
+            <div class="card-meta">
+              <span class="pill">20 min</span>
+              <span class="pill">Serves 2</span>
+              <span class="pill">~45g protein</span>
+            </div>
+            <span class="card-go">See the recipe
+              <svg width="20" height="12" viewBox="0 0 20 12" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6 H17 M12 1 L18 6 L12 11"/></svg>
+            </span>
+          </div>
+        </a>
 
-    <section id="method">
-      <div class="section-head">
-        <span class="section-num">il metodo</span>
-        <h2>How it comes together</h2>
-        <svg class="head-illus" width="40" height="56" viewBox="0 0 40 56" fill="none" aria-hidden="true">
-          <rect x="16" y="2" width="8" height="9" rx="1.5" fill="#5E6A33" stroke="#3A2517" stroke-width="1.8"/>
-          <path d="M15 11 h10 v6 q8 4 8 14 v18 a4 4 0 0 1 -4 4 h-18 a4 4 0 0 1 -4 -4 v-18 q0 -10 8 -14 z" fill="#7C8848" stroke="#3A2517" stroke-width="2"/>
-          <rect x="10" y="33" width="20" height="14" rx="2" fill="#FAF1DD" stroke="#3A2517" stroke-width="1.6"/>
-          <path d="M14 38 q6 -2 12 0 M16 42 h8" stroke="#C9663C" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-        </svg>
-      </div>
-
-      <div class="steps">
-        <div class="step">
-          <div class="step-num"></div>
-          <div class="step-body">
-            <h4>Make the tzatziki</h4>
-            <p>Grate the cucumber on a box grater, then wrap it in a clean towel and squeeze hard to wring out the liquid. Stir it into the yogurt with the garlic, olive oil, the juice of half a lemon, the herbs, and a pinch of salt. Cover and chill.</p>
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num"></div>
-          <div class="step-body">
-            <h4>Prep the vegetables</h4>
-            <p>Halve the tomatoes, thinly slice the red onion, and dice the cucumber. Squeeze the other lemon half over the onion and let it sit a few minutes — it tames the raw bite.</p>
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num"></div>
-          <div class="step-body">
-            <h4>Cook the beef</h4>
-            <p>Heat the olive oil in a large skillet over medium-high. Add the garlic and stir for 30 seconds, then add the beef and break it up. Season with the oregano, cumin, cinnamon, salt, and pepper. Cook 7–8 minutes until browned and crisp at the edges.</p>
-            <span class="timer">⏱ about 8 minutes</span>
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num"></div>
-          <div class="step-body">
-            <h4>Char the pita</h4>
-            <p>Toast each pita straight over a gas flame for 20–30 seconds a side until spotted with char, or use a dry skillet over high heat. Cut into wedges.</p>
-            <span class="timer">⏱ about 1 minute each</span>
-          </div>
-        </div>
-        <div class="step">
-          <div class="step-num"></div>
-          <div class="step-body">
-            <h4>Build the bowls</h4>
-            <p>Lay the pita wedges in each bowl and pile on the beef. Tuck the tomatoes, onion, and cucumber around it, then spoon over plenty of tzatziki. Finish with crumbled feta and a thread of olive oil.</p>
-          </div>
-        </div>
       </div>
     </section>
-
   </main>
 
   <footer class="closing">
-    <div class="closing-illus" aria-hidden="true">
-      <!-- olive sprig -->
-      <svg width="56" height="40" viewBox="0 0 56 40" fill="none">
-        <path d="M4 20 q24 -4 48 0" stroke="#7C8848" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-        <g fill="#5E6A33"><circle cx="16" cy="16" r="4.5"/><circle cx="28" cy="24" r="4.5"/><circle cx="40" cy="16" r="4.5"/></g>
-        <g fill="#E2A235" stroke="#7C8848" stroke-width="1.2"><ellipse cx="22" cy="13" rx="6" ry="3.5" transform="rotate(-20 22 13)"/><ellipse cx="34" cy="13" rx="6" ry="3.5" transform="rotate(20 34 13)"/></g>
-      </svg>
-      <!-- wine glass -->
-      <svg width="34" height="48" viewBox="0 0 34 48" fill="none">
-        <path d="M7 4 h20 q1 16 -10 20 q-11 -4 -10 -20z" fill="#A6291F" stroke="#E2A235" stroke-width="1.6"/>
-        <path d="M17 24 v14 M9 44 h16" stroke="#E2A235" stroke-width="2" stroke-linecap="round"/>
-      </svg>
-      <!-- grapes -->
-      <svg width="44" height="48" viewBox="0 0 44 48" fill="none">
-        <path d="M22 8 q2 -5 8 -6" stroke="#7C8848" stroke-width="2.2" fill="none" stroke-linecap="round"/>
-        <g fill="#C24A33" stroke="#E2A235" stroke-width="1"><circle cx="22" cy="14" r="5"/><circle cx="15" cy="20" r="5"/><circle cx="29" cy="20" r="5"/><circle cx="22" cy="26" r="5"/><circle cx="16" cy="31" r="5"/><circle cx="28" cy="31" r="5"/><circle cx="22" cy="37" r="5"/></g>
-      </svg>
-    </div>
     <div class="knife">buon appetito · καλή όρεξη</div>
     <h3>From our table to yours</h3>
-    <p>Set it in the middle, let everyone build their own, and don't be shy with the tzatziki. That's how we do it at Casa EmRic.</p>
+    <p>Every dish here earned its place by being made more than once. More to come, one favourite at a time.</p>
     <div class="sig">— the family</div>
   </footer>
 
   <div class="tile-ribbon"></div>
 
-<script>
-  // Base recipe at 4 servings. amount in base units.
-  const BASE = 4;
-  const ingredients = {
-    bowls: [
-      { amt: 450, unit: 'g', name: 'ground beef' },
-      { amt: 4, unit: '', name: 'pita breads' },
-      { amt: 100, unit: 'g', name: 'feta cheese, crumbled' },
-      { amt: 200, unit: 'g', name: 'cherry tomatoes' },
-      { amt: 0.5, unit: '', name: 'red onion, thinly sliced' },
-      { amt: 0.5, unit: '', name: 'cucumber, diced' },
-      { amt: 4, unit: 'clove', name: 'garlic, minced' },
-      { amt: 2, unit: 'tbsp', name: 'olive oil' },
-      { amt: 1.5, unit: 'tsp', name: 'dried oregano' },
-      { amt: 1, unit: 'tsp', name: 'ground cumin' },
-      { amt: 0.25, unit: 'tsp', name: 'ground cinnamon' },
-      { amt: 1, unit: 'tsp', name: 'salt' },
-      { amt: 0.5, unit: 'tsp', name: 'black pepper' },
-    ],
-    tzatziki: [
-      { amt: 1, unit: 'cup', name: 'Balkan yogurt' },
-      { amt: 0.5, unit: '', name: 'cucumber, grated & squeezed dry' },
-      { amt: 1, unit: 'clove', name: 'garlic, minced' },
-      { amt: 1, unit: '', name: 'lemon' },
-      { amt: 2, unit: 'tbsp', name: 'fresh dill or mint, chopped' },
-      { amt: 1, unit: 'tbsp', name: 'olive oil' },
-    ],
-  };
-
-  // Pretty fractions for nice display
-  const FRAC = { 0.25: '¼', 0.5: '½', 0.75: '¾', 0.33: '⅓', 0.67: '⅔', 0.125: '⅛' };
-  function fmt(n) {
-    n = Math.round(n * 100) / 100;
-    const whole = Math.floor(n);
-    const rem = Math.round((n - whole) * 100) / 100;
-    let fr = '';
-    // snap to closest known fraction
-    const keys = Object.keys(FRAC).map(Number);
-    let best = null, bestDiff = 0.06;
-    for (const k of keys) { const d = Math.abs(rem - k); if (d < bestDiff) { bestDiff = d; best = k; } }
-    if (best !== null) fr = FRAC[best];
-    if (whole === 0 && fr) return fr;
-    if (fr) return whole + ' ' + fr;
-    if (rem === 0) return String(whole);
-    return String(n);
-  }
-  function pluralUnit(unit, val) {
-    if (unit === 'clove' && val !== 1) return 'cloves';
-    return unit;
-  }
-
-  let servings = BASE;
-  const check = `<span class="check"><svg viewBox="0 0 24 24"><polyline points="4 12 9 18 20 5"/></svg></span>`;
-
-  function render() {
-    const factor = servings / BASE;
-    document.querySelectorAll('ul.ings').forEach(ul => {
-      const group = ul.dataset.group;
-      ul.innerHTML = ingredients[group].map((ing, i) => {
-        const val = ing.amt * factor;
-        const unit = pluralUnit(ing.unit, val);
-        const amtStr = (fmt(val) + (unit ? ' ' + unit : '')).trim();
-        return `<li data-key="${group}-${i}">
-          ${check}
-          <span class="ing-text"><span class="ing-amt">${amtStr}</span> ${ing.name}</span>
-        </li>`;
-      }).join('');
-    });
-    document.getElementById('serv').textContent = servings;
-    document.getElementById('meta-serves').textContent = servings;
-    bindChecks();
-  }
-
-  const checked = new Set();
-  function bindChecks() {
-    document.querySelectorAll('ul.ings li').forEach(li => {
-      const key = li.dataset.key;
-      if (checked.has(key)) li.classList.add('done');
-      li.addEventListener('click', () => {
-        li.classList.toggle('done');
-        if (li.classList.contains('done')) checked.add(key); else checked.delete(key);
-      });
-    });
-  }
-
-  document.getElementById('plus').addEventListener('click', () => {
-    if (servings < 12) { servings++; render(); }
-  });
-  document.getElementById('minus').addEventListener('click', () => {
-    if (servings > 1) { servings--; render(); }
-  });
-
-  render();
-</script>
 </body>
 </html>
